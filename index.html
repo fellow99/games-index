@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="游戏索引 - 精选小游戏合集">
+  <meta name="color-scheme" content="dark light">
+  <title>游戏索引</title>
+  <!-- Apply saved theme BEFORE body renders to prevent flash -->
+  <script>
+    (function(){
+      var t=localStorage.getItem('games-index-theme')||'dark';
+      document.documentElement.setAttribute('data-theme',t);
+      document.documentElement.classList.add('no-transition');
+    })();
+  </script>
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+  <div class="site-wrapper">
+
+    <!-- ========== HEADER ========== -->
+    <header class="site-header">
+      <div class="header-left">
+        <h1 class="site-title"><span class="accent">◆</span> 游戏索引</h1>
+        <p class="site-subtitle">Game Collection</p>
+      </div>
+
+      <button
+        class="theme-toggle"
+        id="theme-toggle"
+        type="button"
+        title="切换亮色/暗色主题"
+        aria-label="切换亮色暗色主题"
+      >
+        <span class="toggle-thumb"></span>
+      </button>
+    </header>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main class="site-main">
+      <div class="section-label">精选游戏</div>
+
+      <div class="games-grid">
+
+        <!-- Card 1: 视觉游戏 -->
+        <a class="game-card" href="../novelgame-by-ai/">
+          <span class="card-glow"></span>
+          <span class="card-number">01</span>
+          <span class="card-icon" aria-hidden="true">🎨</span>
+          <h2 class="card-title">视觉游戏</h2>
+          <p class="card-desc">
+            探索 AI 生成的视觉小说世界。<br>
+            沉浸式互动叙事体验，每一次选择都导向不同的故事结局。
+          </p>
+          <span class="card-link">
+            进入游戏
+            <span aria-hidden="true">→</span>
+          </span>
+        </a>
+
+        <!-- Card 2: 竖版打飞机 -->
+        <a class="game-card" href="../games-airshooting/">
+          <span class="card-glow"></span>
+          <span class="card-number">02</span>
+          <span class="card-icon" aria-hidden="true">🚀</span>
+          <h2 class="card-title">竖版打飞机</h2>
+          <p class="card-desc">
+            经典竖版飞行射击游戏。<br>
+            操控战机躲避弹幕，收集能量道具，挑战极限高分。
+          </p>
+          <span class="card-link">
+            进入游戏
+            <span aria-hidden="true">→</span>
+          </span>
+        </a>
+
+        <!-- Card 3: 扫雷 -->
+        <a class="game-card" href="../games-minesweeper/">
+          <span class="card-glow"></span>
+          <span class="card-number">03</span>
+          <span class="card-icon" aria-hidden="true">💣</span>
+          <h2 class="card-title">扫雷</h2>
+          <p class="card-desc">
+            经典扫雷益智游戏。<br>
+            运用逻辑推理找出所有隐藏地雷，从新手到专家逐级挑战。
+          </p>
+          <span class="card-link">
+            进入游戏
+            <span aria-hidden="true">→</span>
+          </span>
+        </a>
+
+      </div>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+      <span class="footer-text">Game Collection</span>
+      <span class="footer-dot"></span>
+      <span class="footer-text">2026</span>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
